@@ -1,6 +1,6 @@
 module github.com/zitadel/typescript/acceptance/idp/oidc
 
-go 1.24.1
+go 1.25.0
 
 require github.com/zitadel/oidc/v3 v3.37.0
 
@@ -23,5 +23,5 @@ require (
 	go.opentelemetry.io/otel/trace v1.29.0 // indirect
 	golang.org/x/oauth2 v0.28.0 // indirect
 	golang.org/x/sys v0.30.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
